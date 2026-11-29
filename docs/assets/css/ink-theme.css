@@ -682,6 +682,43 @@ a:hover {
   text-align: center;
 }
 
+.ink-plans-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.ink-plans-grid .ink-plan-card {
+  max-width: none;
+  margin: 0;
+}
+
+@media (min-width: 60rem) {
+  .ink-plans-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ink-plan-card--destaque {
+  border-top-color: var(--ink-accent-strong);
+}
+
+.ink-pre-badge {
+  display: inline-block;
+  margin-left: .5rem;
+  padding: .15rem .6rem;
+  border: 1px solid var(--ink-accent);
+  border-radius: 999px;
+  color: var(--ink-accent-strong);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
 .ink-plan-kicker {
   margin: 0;
   color: var(--ink-accent-strong);

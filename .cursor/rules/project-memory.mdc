@@ -13,6 +13,7 @@ alwaysApply: true
 - **Versão no checkout:** v2.2.1 (`agenda-java/pom.xml`; não existe arquivo `VERSION` na raiz), correção do download da atualização e Jackson 3.1.7 (04/11/2026). Tag, release, edição de corpo de releases e deploy da loja só com aprovação do dono.
 - **Publicada no GitHub:** v2.2.1 (Windows e Linux, Latest desde 04/11/2026; jar ofuscado). v2.1.0, v2.0.4, v2.0.3, v2.0.2, v2.0.1 e v2.0.0 no histórico. Não haverá macOS nativo (PWA não antes de 2028).
 - **Suporte ao Desktop:** correções 2.2.x (achados de QA, sem funcionalidade nova) até o S9 da 3.0.
+- **Dois planos na loja (desde 29/11/2026):** **Ink Individual** (v2.2.1) é gratuito, sem prazo, CTA ativo para o download da 2.2.1; **Ink Equipe** (Desktop 2.3.0) é assinatura de R$ 79,90/mês por estabelecimento — não por profissional ou cadeira — com lançamento em 29/01/2027, anunciado como pré-lançamento com CTA para a lista de interesse em `canal-feedback.html`. A linha Individual × Equipe é a vinculação de cada atendimento a um profissional e o presença×pagamento por sessão (a v2.2.1 já traz logins com papéis). Comissão/repasse por profissional é P2, fora da 2.3.0, e não é prometido na loja.
 
 ## Matriz
 - **Portfólio:** `portfolio.html#caracore-ink-agenda`
