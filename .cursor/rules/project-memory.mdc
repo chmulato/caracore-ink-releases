@@ -1,5 +1,5 @@
 ---
-description: Memória da loja Ink Agenda — caracore-ink-releases; vitrine ink.caracore.com.br; v2.2.1 publicada em 04/11/2026
+description: Memória da loja Ink Agenda — caracore-ink-releases; vitrine ink.caracore.com.br; v2.3.0 publicada em 24/12/2026 (v2.2.1 é a versão anterior)
 alwaysApply: true
 ---
 
@@ -10,10 +10,10 @@ alwaysApply: true
 - **URL:** https://ink.caracore.com.br/
 - **Publicação:** GitHub Pages a partir de **docs/**.
 - **Oficina:** caracore-ink
-- **Versão no checkout:** v2.2.1 (`agenda-java/pom.xml`; não existe arquivo `VERSION` na raiz), correção do download da atualização e Jackson 3.1.7 (04/11/2026). Tag, release, edição de corpo de releases e deploy da loja só com aprovação do dono.
-- **Publicada no GitHub:** v2.2.1 (Windows e Linux, Latest desde 04/11/2026; jar ofuscado). v2.1.0, v2.0.4, v2.0.3, v2.0.2, v2.0.1 e v2.0.0 no histórico. Não haverá macOS nativo (PWA não antes de 2028).
-- **Suporte ao Desktop:** correções 2.2.x (achados de QA, sem funcionalidade nova) até o S9 da 3.0.
-- **Dois planos na loja (desde 29/11/2026):** **Ink Individual** (v2.2.1) é gratuito, sem prazo, CTA ativo para o download da 2.2.1; **Ink Equipe** (Desktop 2.3.0) é assinatura de R$ 79,90/mês por estabelecimento — não por profissional ou cadeira — com lançamento em 29/01/2027, anunciado como pré-lançamento com CTA para a lista de interesse em `canal-feedback.html`. A linha Individual × Equipe é a vinculação de cada atendimento a um profissional e o presença×pagamento por sessão (a v2.2.1 já traz logins com papéis). Comissão/repasse por profissional é P2, fora da 2.3.0, e não é prometido na loja.
+- **Versão no checkout:** v2.3.0. Esta raiz **tem** `VERSION` (2.3.0 desde 24/12/2026 — a nota anterior, «não existe arquivo `VERSION` na raiz», estava errada e fica corrigida aqui); o `pom.xml` do produto vive na oficina `caracore-ink` (`agenda-java/pom.xml`). Tag, release, edição de corpo de releases e deploy da loja só com aprovação do dono.
+- **Publicada no GitHub:** v2.3.0 (Windows e Linux, Latest desde 24/12/2026; canal `stable`, `mandatory: false`, `min_supported: 2.0.2`). **v2.2.1** (04/11/2026) é a versão anterior; v2.1.0, v2.0.4, v2.0.3, v2.0.2, v2.0.1 e v2.0.0 seguem no histórico. Não haverá macOS nativo (PWA não antes de 2028).
+- **Suporte ao Desktop:** correções pontuais da linha vigente (2.3.x; antes 2.2.x — achados de QA, sem funcionalidade nova) até o S9 da 3.0.
+- **Dois planos na loja (desde 29/11/2026; copy atualizada em 24/12/2026 com a 2.3.0 publicada):** **Ink Individual** (v2.3.0) é gratuito, sem prazo, CTA ativo para o download; **Ink Equipe** (Desktop 2.3.0) é assinatura de R$ 79,90/mês por estabelecimento — não por profissional ou cadeira —, cobrada **manualmente pelo canal de atendimento**, sem bloqueio automático dentro do app (decisão da oficina em 15/11/2026, registrada em `caracore-ink/docs/PRODUTO_INK_AGENDA_EQUIPE.md:13`). A data de lançamento 29/01/2027 foi superada pela publicação de 24/12/2026 e saiu das páginas. A linha Individual × Equipe é a vinculação de cada atendimento a um profissional e o presença×pagamento por sessão. Comissão/repasse por profissional é P2, fora da 2.3.0, e não é prometido na loja.
 
 ## Matriz
 - **Portfólio:** `portfolio.html#caracore-ink-agenda`
@@ -22,7 +22,8 @@ alwaysApply: true
 
 ## Canal público (não misturar)
 - Tag **v2.0.0** (publicada): ZIP `3f331dcf8d7f70769debc15f32879338677cfe62c30d19182b931ac07f554832` · setup `7fb35a24a79a05115d021bce6428c938425216a1fcd75a07ff569dd978ff1bba`. Não apagar a tag.
-- Tag **v2.2.1** (publicada): setup `39eafa4af39a439cf5c905ad08d4f552fd6cfbe1ef98f54b4c937bfc270c124b` · ZIP `4baf257d5136bb497f93c2927ec8ec536af91c853219bb71d0abe6e1deef98b1` · deb `1b89bb7655bf504ab6e19c702e70d78e32683ef3b7653cbfe8227d1f841cef14`. O SHA256 tem de ser idêntico em `download.html`, `versoes.html`, `artifacts/checksum.sha256`, `checksum.sha256` da raiz, `RELEASE_NOTES_v2.2.1.md`, README e release GitHub.
+- Tag **v2.3.0** (publicada, Latest em 24/12/2026): setup `7eb02c6c51693abf8bf2f90ca09ebf978e1b92e2330c1766c7c820ee1d44fb57` (63.025.664 B) · ZIP `bc3ceaaaa05cbb7a2426d397f8b2def4ae0d1c0b638ce0e4cd7d5269315a23e8` (61.548.312 B) · deb `0a478e46d35fe5303c709a38ea8a2d993a7f008e47b77f1a7033ee5bdfbef9f0` (51.519.324 B). Os três hashes foram revalidados no byte baixado (HTTP 200) contra `SHA256SUMS.txt` da release. Têm de ser idênticos em `download.html`, `versoes.html`, `index.html`, `README.md`, `RELEASE_NOTES_v2.3.0.md`, `docs/artifacts/checksum-v2.3.0.sha256` e os assets da release. **Atenção medida:** `checksum-linux-2.3.0.txt` não existe na tag (404) — o `release-channel.js` sintetiza essa URL para `checksums-linux`, então as páginas apontam para `SHA256SUMS.txt`; `checksum.sha256`/`checksum.md5` da raiz e `docs/artifacts/checksum.sha256` são fotografia da v2.2.1 e não foram regravados.
+- Tag **v2.2.1** (publicada, versão anterior): setup `39eafa4af39a439cf5c905ad08d4f552fd6cfbe1ef98f54b4c937bfc270c124b` · ZIP `4baf257d5136bb497f93c2927ec8ec536af91c853219bb71d0abe6e1deef98b1` · deb `1b89bb7655bf504ab6e19c702e70d78e32683ef3b7653cbfe8227d1f841cef14`. Os três pacotes continuam 200 na tag; era esse o conjunto de hashes que tinha de bater, por item, em `download.html`, `versoes.html`, `artifacts/checksum.sha256`, `checksum.sha256` da raiz, `RELEASE_NOTES_v2.2.1.md`, README e release GitHub — régua que segue valendo para o histórico.
 - O canal (`api.caracore.com.br/releases/ink/latest.json`) acompanha a release Latest do GitHub em até 15 min; o manifesto é assinado no Railway com a chave `ink-2026-11`.
 - Dados do app: `%LOCALAPPDATA%\CaraCore\AgendaInk\` (`agenda.db`, `backups\`, `logs\`).
 - macOS nativo não é anunciado (a 3.0 atende pelo navegador). O `.deb` Linux é entregue desde a 2.1.0. RC1–RC8 substituídas pela linha 2.0.
@@ -33,13 +34,13 @@ alwaysApply: true
 - A 3.0 **substitui** o Desktop v2. O download da v2 só sai da loja depois da importação dos dados e de aviso com data (S9).
 - Não prometer a 3.0 offline-first nem disponível. Canónico: `caracore-ink/docs/PLANO_PWA.md`.
 
-## Primeiro acesso (fiel ao app 2.2.1)
+## Primeiro acesso (descrito a partir do app 2.2.1; a 2.3.0 não altera o roteiro nas notas publicadas — revalidar na homologação visual)
 - Sem usuário seed nem credencial na tela. Não documentar admin/admin nem admin/admin123.
 - 1ª abertura: aviso “Seus dados ficam só neste computador” → **Passo 1 de 3 — Identificação** (celular, Continuar) → **Passo 2 de 3 — Senha e recuperação local** (perfil, senha 8+, frase 10+, 8 códigos de emergência, “Concluir configuração”) → só então o login.
 - “Esqueci minha senha”: código de 6 dígitos válido por 15 minutos, só neste PC (frase ou código de emergência; sem SMS/e-mail).
 - Páginas: `primeiro-acesso.html` · `artifacts/instalacao-windows.html#primeiro-acesso` · `manual.html` · wiki `#primeiros-passos`
 
-## Funções que a loja promete (todas existem na v2.2.1)
+## Funções que a loja promete (as da v2.2.1 existem; as novas da v2.3.0 saem das notas assinadas e aguardam a homologação visual)
 - Três perfis — Tatuagem, Odontologia e Beleza — no mesmo executável; equipe com papéis (Administrador, Agenda, Financeiro); mensageria por WhatsApp ou Telegram (o app **abre** a conversa com o texto; não envia, não confirma e não lê mensagens).
 - Sessão com horário em minutos, duração (30 min a 8 h) e valor; check “Pagou”; sem sobreposição.
 - Dashboard → Resultados: faturamento, ticket médio e saldo do mês; faturamento, média mensal e ticket médio do ano.

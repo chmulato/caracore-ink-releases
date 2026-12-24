@@ -1,0 +1,4 @@
+# SHA256 oficiais da tag v2.3.0 (Windows e Linux). Fonte: checksum.sha256 / SHA256SUMS.txt da release, revalidados no byte baixado (HTTP 200) em 24/12/2026.
+bc3ceaaaa05cbb7a2426d397f8b2def4ae0d1c0b638ce0e4cd7d5269315a23e8 *AgendaInk-2.3.0-windows.zip
+7eb02c6c51693abf8bf2f90ca09ebf978e1b92e2330c1766c7c820ee1d44fb57 *AgendaInk-2.3.0-windows-setup.exe
+0a478e46d35fe5303c709a38ea8a2d993a7f008e47b77f1a7033ee5bdfbef9f0 *agenda-ink-2.3.0-linux.deb

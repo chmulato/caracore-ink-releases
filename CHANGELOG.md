@@ -2,6 +2,32 @@
 
 Todos os cambios notáveis neste projeto são documentados neste arquivo.
 
+## [2.3.0] - 24 de dezembro de 2026
+
+Versão estável atual, publicada em 24/12/2026 às 13:18Z no canal `stable` com manifesto assinado (`ink-2026-11`, `mandatory: false`, `min_supported: 2.0.2`). Notas completas em [`RELEASE_NOTES_v2.3.0.md`](RELEASE_NOTES_v2.3.0.md). **Não é anúncio de homologação:** o checklist da oficina `caracore-ink` segue com blocos pendentes, listados abaixo.
+
+### Adicionado
+- **Equipe:** agendamento vinculado a um profissional, agenda por pessoa e registro de atendimento na recepção sem valores.
+- **Escopo do estúdio:** catálogo e políticas por usuário, separando o que é do profissional e o que é da equipe.
+- **Telas de usuários por perfil:** papéis de recepção, secretária, administração e financeiro no aplicativo.
+- **Dossiê `.inkbak` com senha** e restauro em computador novo; jornada de backup encurtada.
+- **Relatório financeiro** com valores e documentos de clientes anonimizados na exportação.
+
+### Alterado
+- Esquema **V26 → V30**: bases de 2.0.1 a 2.2.x migram na primeira abertura, com cópia de segurança antes. Limitação declarada no restauro de `.inkbak` — a migração roda dentro do restauro e o arquivo de origem é a própria cópia.
+- Atualizador: o instalador baixado abre de fato e o caminho completo aparece na tela.
+
+### Loja (vitrine ink.caracore.com.br)
+- `index.html`, `download.html`, `versoes.html`, `manual.html`, `tecnologia.html`, `pwa.html`, `canal-feedback.html`, `mirror-delivery.html`, as três páginas de perfil e as três fichas de instalação passaram da 2.2.1 para a 2.3.0: spans do canal, URLs de asset, tamanhos, SHA-256 e prosa de «versão atual».
+- A 2.2.1 desceu para **versão anterior (legado)** na tabela de versões e ganhou bloco próprio na página de download; os pacotes dela continuam 200 nas tags.
+- Copia de «pré-lançamento em 29/01/2027» saiu das páginas: a 2.3.0 está publicada, e a assinatura do Ink Equipe (R$ 79,90/mês por estabelecimento) é contratada pelo canal de atendimento, sem bloqueio automático no app.
+- Link de somas do Linux trocado de `checksum-linux-2.3.0.txt` (404) para `SHA256SUMS.txt` (200).
+
+### Pendências registradas neste lote
+- Homologação visual das telas novas (R-G01 a R-G03), R-C03 (autoria/profissional legados) e R-C04 (ensaio do snapshot pré-migração com print), perna Linux do CI (R-D02), R-D03/R-D05 e revisão das notas publicadas (R-F01).
+- `VERSION` da raiz passou a `2.3.0`; a árvore da tag `v2.3.0` ainda grafa `2.2.1` nesse arquivo — divergência declarada, tag não se reescreve.
+- `checksum.sha256` e `checksum.md5` da raiz continuam fotografia da v2.2.1; o registro da 2.3.0 entrou como `docs/artifacts/checksum-v2.3.0.sha256`.
+
 ## [2.2.1] - 04 de novembro de 2026
 
 Correção do canal de atualização sobre a 2.1.0. Notas completas em [`RELEASE_NOTES_v2.2.1.md`](RELEASE_NOTES_v2.2.1.md).
